@@ -8,7 +8,7 @@ Currently through-hole designs only, SMT (surface mount) may be added later. Sol
 - [Classic Boost](https://github.com/GuitarML/GuitarPedalPCBs/tree/main/ClassicBoost_1590a) (Compare to LPB-1 Electro-Harmonix) - Through hole design - Analog
 - [TS_Rat_Combo](https://github.com/GuitarML/GuitarPedalPCBs/tree/main/TS_Rat_Combo_1590bb) (Custom Tubescreamer/Rat Combo with order switch) - Through hole design - Analog
 
-[TS_Rat_Combo Vido Demo](https://youtu.be/sKIPp2JIw_E?si=XcfPeCRt2rKBAIOg)
+[TS_Rat_Combo Video Demo](https://youtu.be/sKIPp2JIw_E?si=XcfPeCRt2rKBAIOg)
 
 ## How it works
 1. Download or clone this repo to get the KiCad design files.
