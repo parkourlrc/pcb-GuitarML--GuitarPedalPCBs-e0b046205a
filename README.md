@@ -5,8 +5,8 @@ Currently through-hole designs only, SMT (surface mount) may be added later. Sol
 
 ## Pedals
 
-- [Classic Boost](https://github.com/GuitarML/GuitarPedalPCBs/tree/main/ClassicBoost_1590a) (Compare to LPB-1 Electro-Harmonix) - Through hole design - Analog
-- [TS_Rat_Combo](https://github.com/GuitarML/GuitarPedalPCBs/tree/main/TS_Rat_Combo_1590bb) (Custom Tubescreamer/Rat Combo with order switch) - Through hole design - Analog
+- [Classic Boost](https://github.com/GuitarML/GuitarPedalPCBs/tree/main/ClassicBoost_1590a) (Compare to LPB-1 Electro-Harmonix) - Through hole design - Analog [Tayda Drill Template](https://drill.taydakits.com/box-designs/new?public_key=cUFvSW1sSW1jdHM0TEs5RUJyMTR4UT09Cg==)
+- [TS_Rat_Combo](https://github.com/GuitarML/GuitarPedalPCBs/tree/main/TS_Rat_Combo_1590bb) (Custom Tubescreamer/Rat Combo with order switch) - Through hole design - Analog [Tayda Drill Template](https://drill.taydakits.com/box-designs/new?public_key=cWtpYW44SzdVNUNUK3d1c3gxQ0Y2UT09Cg==)
 
 [TS_Rat_Combo Video Demo](https://youtu.be/sKIPp2JIw_E?si=XcfPeCRt2rKBAIOg)
 
